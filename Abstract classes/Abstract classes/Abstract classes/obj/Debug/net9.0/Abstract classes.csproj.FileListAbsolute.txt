@@ -1,0 +1,14 @@
+C:\Users\Al Habib Trade\OneDrive\Desktop\Abstract classes\Abstract classes\Abstract classes\bin\Debug\net9.0\Abstract classes.exe
+C:\Users\Al Habib Trade\OneDrive\Desktop\Abstract classes\Abstract classes\Abstract classes\bin\Debug\net9.0\Abstract classes.deps.json
+C:\Users\Al Habib Trade\OneDrive\Desktop\Abstract classes\Abstract classes\Abstract classes\bin\Debug\net9.0\Abstract classes.runtimeconfig.json
+C:\Users\Al Habib Trade\OneDrive\Desktop\Abstract classes\Abstract classes\Abstract classes\bin\Debug\net9.0\Abstract classes.dll
+C:\Users\Al Habib Trade\OneDrive\Desktop\Abstract classes\Abstract classes\Abstract classes\bin\Debug\net9.0\Abstract classes.pdb
+C:\Users\Al Habib Trade\OneDrive\Desktop\Abstract classes\Abstract classes\Abstract classes\obj\Debug\net9.0\Abstract classes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Al Habib Trade\OneDrive\Desktop\Abstract classes\Abstract classes\Abstract classes\obj\Debug\net9.0\Abstract classes.AssemblyInfoInputs.cache
+C:\Users\Al Habib Trade\OneDrive\Desktop\Abstract classes\Abstract classes\Abstract classes\obj\Debug\net9.0\Abstract classes.AssemblyInfo.cs
+C:\Users\Al Habib Trade\OneDrive\Desktop\Abstract classes\Abstract classes\Abstract classes\obj\Debug\net9.0\Abstract classes.csproj.CoreCompileInputs.cache
+C:\Users\Al Habib Trade\OneDrive\Desktop\Abstract classes\Abstract classes\Abstract classes\obj\Debug\net9.0\Abstract classes.dll
+C:\Users\Al Habib Trade\OneDrive\Desktop\Abstract classes\Abstract classes\Abstract classes\obj\Debug\net9.0\refint\Abstract classes.dll
+C:\Users\Al Habib Trade\OneDrive\Desktop\Abstract classes\Abstract classes\Abstract classes\obj\Debug\net9.0\Abstract classes.pdb
+C:\Users\Al Habib Trade\OneDrive\Desktop\Abstract classes\Abstract classes\Abstract classes\obj\Debug\net9.0\Abstract classes.genruntimeconfig.cache
+C:\Users\Al Habib Trade\OneDrive\Desktop\Abstract classes\Abstract classes\Abstract classes\obj\Debug\net9.0\ref\Abstract classes.dll
